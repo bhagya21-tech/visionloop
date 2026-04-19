@@ -1,0 +1,5 @@
+data/
+model.pth
+*.json
+__pycache__/
+.env
