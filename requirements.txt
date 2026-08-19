@@ -1,0 +1,22 @@
+# Core ML 
+torch
+torchvision
+scikit-learn
+
+# Data processing
+numpy
+pandas
+
+# Image processing
+pillow
+opencv-python
+
+# Visualization
+matplotlib
+seaborn
+
+# Configuration
+PyYAML
+
+# Web UI
+streamlit 
